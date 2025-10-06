@@ -20,3 +20,5 @@ json-server axios react-redux ...
 - Toolkit
  + Tạo các slice, stores, type của store
  + dùng component Provider of redux bọc và props store do mình đã cấu hình
+
+## 4: cau hinh jsonserver
