@@ -22,3 +22,7 @@ json-server axios react-redux ...
  + dùng component Provider of redux bọc và props store do mình đã cấu hình
 
 ## 4: cau hinh jsonserver
+
+
+
+## 5: cau hinh axios
